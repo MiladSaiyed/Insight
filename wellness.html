@@ -1,0 +1,853 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InsightPU </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="icon" href="images/logo.png" />
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --accent: #facc15;
+    }
+    .bg-primary {
+      background-color: var(--primary) !important;
+    }
+    .text-primary {
+      color: var(--primary) !important;
+    }
+    .btn-primary {
+      background-color: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover {
+      background-color: #2745a6;
+      border-color: #2745a6;
+    }
+    a:hover {
+      color: var(--accent) !important;
+    }
+  </style>
+</head>
+<body style="font-family: 'Times New Roman';">
+
+  <!-- Responsive Navbar -->
+  <nav class="navbar navbar-expand-md bg-primary navbar-dark shadow">
+    <div class="container" style="font-size: 25px;">
+      <img src="images/logo.png" alt="" height="120px" width="120px" >
+      <a class="navbar-brand fw-bold" href="index.html">InsightPU</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Tests
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Stress.html">Stress</a></li>
+            <li><a class="dropdown-item" href="Wellness.html">Wellness</a></li>
+            
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">LogIn/SignUp</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<br><br><br>
+ 
+<center style="font-size: 35px;"><b>Instructions</b></center>
+
+<p style="font-size: 30px; text-align: justify;margin: 30px;">Some statements pertaining to General Well-being have been given. You are requested to read each statement carefully. You have to give your response by choosing
+one most appropriate option out of five options. Write your response in the first thought that
+comes to your mind. Please give free and frank replies without concealing anything while
+answering the statements. The information provided by you will be used for research
+purposes only and will be kept confidential. Your cooperation in filling the scale is highly
+appreciated.</p>
+<br><br>
+<center style="font-size: 35px;"><b>STATEMENTS</b></center><br>
+
+<center>
+<form action="wellness.php" method="POST">
+<table style="font-size: 25px; margin: 50px;">
+    <tr>
+        <th colspan="2"><center>A</center></th>
+    </tr>
+    <tr>
+        <td>
+            1. I feel healthy, energetic and active.
+        </td>
+        <td>
+            <input type="radio" name="I_feel_healthy_energetic_and_active" value="1">Strongly Disagree
+            <input type="radio" name="I_feel_healthy_energetic_and_active" value="2">Disagree
+            <input type="radio" name="I_feel_healthy_energetic_and_active" value="3">Undecided
+            <input type="radio" name="I_feel_healthy_energetic_and_active" value="4">Agree
+            <input type="radio" name="I_feel_healthy_energetic_and_active" value="5">Strongly Agree
+        </td>
+    </tr>
+
+     
+    <tr>
+        <td>
+            2. I do regular physical exercise.
+        </td>
+        <td>
+            <input type="radio" name="I_do_regular_physical_exercise" value="1">Strongly Disagree
+            <input type="radio" name="I_do_regular_physical_exercise" value="2">Disagree
+            <input type="radio" name="I_do_regular_physical_exercise" value="3">Undecided
+            <input type="radio" name="I_do_regular_physical_exercise" value="4">Agree
+            <input type="radio" name="I_do_regular_physical_exercise" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            3. Meditation is a part of my daily routine.
+        </td>
+        <td>
+            <input type="radio" name="Meditation_is_a_part_of_my_daily_routine" value="1">Strongly Disagree
+            <input type="radio" name="Meditation_is_a_part_of_my_daily_routine" value="2">Disagree
+            <input type="radio" name="Meditation_is_a_part_of_my_daily_routine" value="3">Undecided
+            <input type="radio" name="Meditation_is_a_part_of_my_daily_routine" value="4">Agree
+            <input type="radio" name="Meditation_is_a_part_of_my_daily_routine" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            4. I take a well-balanced and nutritious diet.
+        </td>
+        <td>
+            <input type="radio" name="I_take_a_well_balanced_and_nutritious_diet" value="1">Strongly Disagree
+            <input type="radio" name="I_take_a_well_balanced_and_nutritious_diet" value="2">Disagree
+            <input type="radio" name="I_take_a_well_balanced_and_nutritious_diet" value="3">Undecided
+            <input type="radio" name="I_take_a_well_balanced_and_nutritious_diet" value="4">Agree
+            <input type="radio" name="I_take_a_well_balanced_and_nutritious_diet" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            5. I consider myself good-looking.
+        </td>
+        <td>
+            <input type="radio" name="I_consider_myself_good_looking" value="1">Strongly Disagree
+            <input type="radio" name="I_consider_myself_good_looking" value="2">Disagree
+            <input type="radio" name="I_consider_myself_good_looking" value="3">Undecided
+            <input type="radio" name="I_consider_myself_good_looking" value="4">Agree
+            <input type="radio" name="I_consider_myself_good_looking" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            6. I have several healthy habits e.g., healthy eating habits, sleeping at time, wearing neat
+and clean clothes, no smoking, no drugs.
+        </td>
+        <td>
+            <input type="radio" name="I_have_several_healthy_habits" value="1">Strongly Disagree
+            <input type="radio" name="I_have_several_healthy_habits" value="2">Disagree
+            <input type="radio" name="I_have_several_healthy_habits" value="3">Undecided
+            <input type="radio" name="I_have_several_healthy_habits" value="4">Agree
+            <input type="radio" name="I_have_several_healthy_habits" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           7. I feel sleepy all the time.
+        </td>
+        <td>
+            <input type="radio" name="I_feel_sleepy_all_the_time" value="5">Strongly Disagree
+            <input type="radio" name="I_feel_sleepy_all_the_time" value="4">Disagree
+            <input type="radio" name="I_feel_sleepy_all_the_time" value="3">Undecided
+            <input type="radio" name="I_feel_sleepy_all_the_time" value="2">Agree
+            <input type="radio" name="I_feel_sleepy_all_the_time" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            8. My mouth emits a bad smell all the time.
+        </td>
+        <td>
+            <input type="radio" name="My_mouth_emits_a_bad_smell_all_the_time" value="5">Strongly Disagree
+            <input type="radio" name="My_mouth_emits_a_bad_smell_all_the_time" value="4">Disagree
+            <input type="radio" name="My_mouth_emits_a_bad_smell_all_the_time" value="3">Undecided
+            <input type="radio" name="My_mouth_emits_a_bad_smell_all_the_time" value="2">Agree
+            <input type="radio" name="My_mouth_emits_a_bad_smell_all_the_time" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+          9. Most of the time, I feel tired.
+        </td>
+        <td>
+            <input type="radio" name="Most_of_the_time_I_feel_tired" value="5">Strongly Disagree
+            <input type="radio" name="Most_of_the_time_I_feel_tired" value="4">Disagree
+            <input type="radio" name="Most_of_the_time_I_feel_tired" value="3">Undecided
+            <input type="radio" name="Most_of_the_time_I_feel_tired" value="2">Agree
+            <input type="radio" name="Most_of_the_time_I_feel_tired" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           10. I spend time on my interests and hobbies.
+        </td>
+        <td>
+            <input type="radio" name="I_spend_time_on_my_interests_and_hobbies" value="1">Strongly Disagree
+            <input type="radio" name="I_spend_time_on_my_interests_and_hobbies" value="2">Disagree
+            <input type="radio" name="I_spend_time_on_my_interests_and_hobbies" value="3">Undecided
+            <input type="radio" name="I_spend_time_on_my_interests_and_hobbies" value="4">Agree
+            <input type="radio" name="I_spend_time_on_my_interests_and_hobbies" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           11. I like my daily-routine
+        </td>
+        <td>
+            <input type="radio" name="I_like_my_daily_routine" value="1">Strongly Disagree
+            <input type="radio" name="I_like_my_daily_routine" value="2">Disagree
+            <input type="radio" name="I_like_my_daily_routine" value="3">Undecided
+            <input type="radio" name="I_like_my_daily_routine" value="4">Agree
+            <input type="radio" name="I_like_my_daily_routine" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <th colspan="2"><center>B</center></th>
+    </tr>
+    <tr>
+        <td>
+           12. My emotions get hurt quickly.
+        </td>
+        <td>
+            <input type="radio" name="My_emotions_get_hurt_quickly" value="5">Strongly Disagree
+            <input type="radio" name="My_emotions_get_hurt_quickly" value="4">Disagree
+            <input type="radio" name="My_emotions_get_hurt_quickly" value="3">Undecided
+            <input type="radio" name="My_emotions_get_hurt_quickly" value="2">Agree
+            <input type="radio" name="My_emotions_get_hurt_quickly" value="1">Strongly Agree
+        </td>
+    </tr>
+
+     <tr>
+        <td>
+           13. I get worried about petty things.
+        </td>
+        <td>
+            <input type="radio" name="I_get_worried_about_petty_things" value="5">Strongly Disagree
+            <input type="radio" name="I_get_worried_about_petty_things" value="4">Disagree
+            <input type="radio" name="I_get_worried_about_petty_things" value="3">Undecided
+            <input type="radio" name="I_get_worried_about_petty_things" value="2">Agree
+            <input type="radio" name="I_get_worried_about_petty_things" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           14. I often feel aggrieved.
+        </td>
+        <td>
+            <input type="radio" name="I_often_feel_aggrieved" value="5">Strongly Disagree
+            <input type="radio" name="I_often_feel_aggrieved" value="4">Disagree
+            <input type="radio" name="I_often_feel_aggrieved" value="3">Undecided
+            <input type="radio" name="I_often_feel_aggrieved" value="2">Agree
+            <input type="radio" name="I_often_feel_aggrieved" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           15. Nobody knows how unhappy I am.
+        </td>
+        <td>
+            <input type="radio" name="Nobody_knows_how_unhappy_I_am" value="5">Strongly Disagree
+            <input type="radio" name="Nobody_knows_how_unhappy_I_am" value="4">Disagree
+            <input type="radio" name="Nobody_knows_how_unhappy_I_am" value="3">Undecided
+            <input type="radio" name="Nobody_knows_how_unhappy_I_am" value="2">Agree
+            <input type="radio" name="Nobody_knows_how_unhappy_I_am" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           16. My mind remains puzzled all the time.
+        </td>
+        <td>
+            <input type="radio" name="My_mind_remains_puzzled_all_the_time" value="5">Strongly Disagree
+            <input type="radio" name="My_mind_remains_puzzled_all_the_time" value="4">Disagree
+            <input type="radio" name="My_mind_remains_puzzled_all_the_time" value="3">Undecided
+            <input type="radio" name="My_mind_remains_puzzled_all_the_time" value="2">Agree
+            <input type="radio" name="My_mind_remains_puzzled_all_the_time" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           17. Sometimes, I wish to commit suicide.
+        </td>
+        <td>
+            <input type="radio" name="Sometimes_I_wish_to_commit_suicide" value="5">Strongly Disagree
+            <input type="radio" name="Sometimes_I_wish_to_commit_suicide" value="4">Disagree
+            <input type="radio" name="Sometimes_I_wish_to_commit_suicide" value="3">Undecided
+            <input type="radio" name="Sometimes_I_wish_to_commit_suicide" value="2">Agree
+            <input type="radio" name="Sometimes_I_wish_to_commit_suicide" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           18. Sometimes, I feel disgusted with myself.
+        </td>
+        <td>
+            <input type="radio" name="Sometimes_I_feel_disgusted_with_myself" value="5">Strongly Disagree
+            <input type="radio" name="Sometimes_I_feel_disgusted_with_myself" value="4">Disagree
+            <input type="radio" name="Sometimes_I_feel_disgusted_with_myself" value="3">Undecided
+            <input type="radio" name="Sometimes_I_feel_disgusted_with_myself" value="2">Agree
+            <input type="radio" name="Sometimes_I_feel_disgusted_with_myself" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           19. Most of the time, I feel restless.
+        </td>
+        <td>
+            <input type="radio" name="Most_of_the_time_I_feel_restless" value="5">Strongly Disagree
+            <input type="radio" name="Most_of_the_time_I_feel_restless" value="4">Disagree
+            <input type="radio" name="Most_of_the_time_I_feel_restless" value="3">Undecided
+            <input type="radio" name="Most_of_the_time_I_feel_restless" value="2">Agree
+            <input type="radio" name="Most_of_the_time_I_feel_restless" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           20. Most of the time, I do not take interest in any task.
+        </td>
+        <td>
+            <input type="radio" name="Most_of_the_time_I_do_not_take_interest_in_any_task" value="5">Strongly Disagree
+            <input type="radio" name="Most_of_the_time_I_do_not_take_interest_in_any_task" value="4">Disagree
+            <input type="radio" name="Most_of_the_time_I_do_not_take_interest_in_any_task" value="3">Undecided
+            <input type="radio" name="Most_of_the_time_I_do_not_take_interest_in_any_task" value="2">Agree
+            <input type="radio" name="Most_of_the_time_I_do_not_take_interest_in_any_task" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           21. I am impatient, selfish and get easily bored.
+        </td>
+        <td>
+            <input type="radio" name="I_am_impatient_selfish_and_get_easily_bored" value="5">Strongly Disagree
+            <input type="radio" name="I_am_impatient_selfish_and_get_easily_bored" value="4">Disagree
+            <input type="radio" name="I_am_impatient_selfish_and_get_easily_bored" value="3">Undecided
+            <input type="radio" name="I_am_impatient_selfish_and_get_easily_bored" value="2">Agree
+            <input type="radio" name="I_am_impatient_selfish_and_get_easily_bored" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           22. I am a cheerful boy/girl.
+        </td>
+        <td>
+            <input type="radio" name="I_am_a_cheerful_boy_girl" value="1">Strongly Disagree
+            <input type="radio" name="I_am_a_cheerful_boy_girl" value="2">Disagree
+            <input type="radio" name="I_am_a_cheerful_boy_girl" value="3">Undecided
+            <input type="radio" name="I_am_a_cheerful_boy_girl" value="4">Agree
+            <input type="radio" name="I_am_a_cheerful_boy_girl" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           23. I am confident and independent in my decisions.
+        </td>
+        <td>
+            <input type="radio" name="I_am_confident_and_independent_in_my_decisions" value="1">Strongly Disagree
+            <input type="radio" name="I_am_confident_and_independent_in_my_decisions" value="2">Disagree
+            <input type="radio" name="I_am_confident_and_independent_in_my_decisions" value="3">Undecided
+            <input type="radio" name="I_am_confident_and_independent_in_my_decisions" value="4">Agree
+            <input type="radio" name="I_am_confident_and_independent_in_my_decisions" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           24. I am alert and able to cope with stress.
+        </td>
+        <td>
+            <input type="radio" name="I_am_alert_and_able_to_cope_with_stress" value="1">Strongly Disagree
+            <input type="radio" name="I_am_alert_and_able_to_cope_with_stress" value="2">Disagree
+            <input type="radio" name="I_am_alert_and_able_to_cope_with_stress" value="3">Undecided
+            <input type="radio" name="I_am_alert_and_able_to_cope_with_stress" value="4">Agree
+            <input type="radio" name="I_am_alert_and_able_to_cope_with_stress" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           25. I share my feelings with my close friends.
+        </td>
+        <td>
+            <input type="radio" name="I_share_my_feelings_with_my_close_friends" value="1">Strongly Disagree
+            <input type="radio" name="I_share_my_feelings_with_my_close_friends" value="2">Disagree
+            <input type="radio" name="I_share_my_feelings_with_my_close_friends" value="3">Undecided
+            <input type="radio" name="I_share_my_feelings_with_my_close_friends" value="4">Agree
+            <input type="radio" name="I_share_my_feelings_with_my_close_friends" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <th colspan="2"><center>C</center></th>
+    </tr>
+
+    <tr>
+        <td>
+           26. I enjoy being with others.
+        </td>
+        <td>
+            <input type="radio" name="I_enjoy_being_with_others" value="1">Strongly Disagree
+            <input type="radio" name="I_enjoy_being_with_others" value="2">Disagree
+            <input type="radio" name="I_enjoy_being_with_others" value="3">Undecided
+            <input type="radio" name="I_enjoy_being_with_others" value="4">Agree
+            <input type="radio" name="I_enjoy_being_with_others" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           27. I enjoy attending parties.
+        </td>
+        <td>
+            <input type="radio" name="I_enjoy_attending_parties" value="1">Strongly Disagree
+            <input type="radio" name="I_enjoy_attending_parties" value="2">Disagree
+            <input type="radio" name="I_enjoy_attending_parties" value="3">Undecided
+            <input type="radio" name="I_enjoy_attending_parties" value="4">Agree
+            <input type="radio" name="I_enjoy_attending_parties" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           28. I make friends easily.
+        </td>
+        <td>
+            <input type="radio" name="I_make_friends_easily" value="1">Strongly Disagree
+            <input type="radio" name="I_make_friends_easily" value="2">Disagree
+            <input type="radio" name="I_make_friends_easily" value="3">Undecided
+            <input type="radio" name="I_make_friends_easily" value="4">Agree
+            <input type="radio" name="I_make_friends_easily" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           29. I have so many friends.
+        </td>
+        <td>
+            <input type="radio" name="I_have_so_many_friends" value="1">Strongly Disagree
+            <input type="radio" name="I_have_so_many_friends" value="2">Disagree
+            <input type="radio" name="I_have_so_many_friends" value="3">Undecided
+            <input type="radio" name="I_have_so_many_friends" value="4">Agree
+            <input type="radio" name="I_have_so_many_friends" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           30. I am liked by my class-mates.
+        </td>
+        <td>
+            <input type="radio" name="I_am_liked_by_my_class_mates" value="1">Strongly Disagree
+            <input type="radio" name="I_am_liked_by_my_class_mates" value="2">Disagree
+            <input type="radio" name="I_am_liked_by_my_class_mates" value="3">Undecided
+            <input type="radio" name="I_am_liked_by_my_class_mates" value="4">Agree
+            <input type="radio" name="I_am_liked_by_my_class_mates" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           31. Most of the time, my friends agree with me.
+        </td>
+        <td>
+            <input type="radio" name="Most_of_the_time_my_friends_agree_with_me" value="1">Strongly Disagree
+            <input type="radio" name="Most_of_the_time_my_friends_agree_with_me" value="2">Disagree
+            <input type="radio" name="Most_of_the_time_my_friends_agree_with_me" value="3">Undecided
+            <input type="radio" name="Most_of_the_time_my_friends_agree_with_me" value="4">Agree
+            <input type="radio" name="Most_of_the_time_my_friends_agree_with_me" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           32. I enjoy companionship with my friends at functions.
+        </td>
+        <td>
+            <input type="radio" name="I_enjoy_companionship_with_my_friends_at_functions" value="1">Strongly Disagree
+            <input type="radio" name="I_enjoy_companionship_with_my_friends_at_functions" value="2">Disagree
+            <input type="radio" name="I_enjoy_companionship_with_my_friends_at_functions" value="3">Undecided
+            <input type="radio" name="I_enjoy_companionship_with_my_friends_at_functions" value="4">Agree
+            <input type="radio" name="I_enjoy_companionship_with_my_friends_at_functions" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           33. I participate in volunteer activities.
+        </td>
+        <td>
+            <input type="radio" name="I_participate_in_volunteer_activities" value="1">Strongly Disagree
+            <input type="radio" name="I_participate_in_volunteer_activities" value="2">Disagree
+            <input type="radio" name="I_participate_in_volunteer_activities" value="3">Undecided
+            <input type="radio" name="I_participate_in_volunteer_activities" value="4">Agree
+            <input type="radio" name="I_participate_in_volunteer_activities" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           34. My friends and family trust me.
+        </td>
+        <td>
+            <input type="radio" name="My_friends_and_family_trust_me" value="1">Strongly Disagree
+            <input type="radio" name="My_friends_and_family_trust_me" value="2">Disagree
+            <input type="radio" name="My_friends_and_family_trust_me" value="3">Undecided
+            <input type="radio" name="My_friends_and_family_trust_me" value="4">Agree
+            <input type="radio" name="My_friends_and_family_trust_me" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           35. I enjoy the beauty of nature.
+        </td>
+        <td>
+            <input type="radio" name="I_enjoy_the_beauty_of_nature" value="1">Strongly Disagree
+            <input type="radio" name="I_enjoy_the_beauty_of_nature" value="2">Disagree
+            <input type="radio" name="I_enjoy_the_beauty_of_nature" value="3">Undecided
+            <input type="radio" name="I_enjoy_the_beauty_of_nature" value="4">Agree
+            <input type="radio" name="I_enjoy_the_beauty_of_nature" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           36. I make the best use of my time.
+        </td>
+        <td>
+            <input type="radio" name="I_make_the_best_use_of_my_time" value="1">Strongly Disagree
+            <input type="radio" name="I_make_the_best_use_of_my_time" value="2">Disagree
+            <input type="radio" name="I_make_the_best_use_of_my_time" value="3">Undecided
+            <input type="radio" name="I_make_the_best_use_of_my_time" value="4">Agree
+            <input type="radio" name="I_make_the_best_use_of_my_time" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           37. I am happy with my life.
+        </td>
+        <td>
+            <input type="radio" name="I_am_happy_with_my_life" value="1">Strongly Disagree
+            <input type="radio" name="I_am_happy_with_my_life" value="2">Disagree
+            <input type="radio" name="I_am_happy_with_my_life" value="3">Undecided
+            <input type="radio" name="I_am_happy_with_my_life" value="4">Agree
+            <input type="radio" name="I_am_happy_with_my_life" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           38. I usually feel alone most of the time.
+        </td>
+        <td>
+            <input type="radio" name="I_usually_feel_alone_most_of_the_time" value="5">Strongly Disagree
+            <input type="radio" name="I_usually_feel_alone_most_of_the_time" value="4">Disagree
+            <input type="radio" name="I_usually_feel_alone_most_of_the_time" value="3">Undecided
+            <input type="radio" name="I_usually_feel_alone_most_of_the_time" value="2">Agree
+            <input type="radio" name="I_usually_feel_alone_most_of_the_time" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           39. Sometimes, I feel that nobody likes me.
+        </td>
+        <td>
+            <input type="radio" name="Sometimes_I_feel_that_nobody_likes_me" value="5">Strongly Disagree
+            <input type="radio" name="Sometimes_I_feel_that_nobody_likes_me" value="4">Disagree
+            <input type="radio" name="Sometimes_I_feel_that_nobody_likes_me" value="3">Undecided
+            <input type="radio" name="Sometimes_I_feel_that_nobody_likes_me" value="2">Agree
+            <input type="radio" name="Sometimes_I_feel_that_nobody_likes_me" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           40. I often feel alone at parties and picnics.
+        </td>
+        <td>
+            <input type="radio" name="I_often_feel_alone_at_parties_and_picnics" value="5">Strongly Disagree
+            <input type="radio" name="I_often_feel_alone_at_parties_and_picnics" value="4">Disagree
+            <input type="radio" name="I_often_feel_alone_at_parties_and_picnics" value="3">Undecided
+            <input type="radio" name="I_often_feel_alone_at_parties_and_picnics" value="2">Agree
+            <input type="radio" name="I_often_feel_alone_at_parties_and_picnics" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           41. I like to be alone rather than being with my mates.
+        </td>
+        <td>
+            <input type="radio" name="I_like_to_be_alone_rather_than_being_with_my_mates" value="5">Strongly Disagree
+            <input type="radio" name="I_like_to_be_alone_rather_than_being_with_my_mates" value="4">Disagree
+            <input type="radio" name="I_like_to_be_alone_rather_than_being_with_my_mates" value="3">Undecided
+            <input type="radio" name="I_like_to_be_alone_rather_than_being_with_my_mates" value="2">Agree
+            <input type="radio" name="I_like_to_be_alone_rather_than_being_with_my_mates" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           42. I convey my views without hesitation in the presence of others.
+        </td>
+        <td>
+            <input type="radio" name="I_convey_my_views_without_hesitation" value="1">Strongly Disagree
+            <input type="radio" name="I_convey_my_views_without_hesitation" value="2">Disagree
+            <input type="radio" name="I_convey_my_views_without_hesitation" value="3">Undecided
+            <input type="radio" name="I_convey_my_views_without_hesitation" value="4">Agree
+            <input type="radio" name="I_convey_my_views_without_hesitation" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <th colspan="2"><center>D</center></th>
+    </tr>
+
+    <tr>
+        <td>
+           43. The college environment seems unamusing to me.
+        </td>
+        <td>
+            <input type="radio" name="The_college_environment_seems_unamusing_to_me" value="5">Strongly Disagree
+            <input type="radio" name="The_college_environment_seems_unamusing_to_me" value="4">Disagree
+            <input type="radio" name="The_college_environment_seems_unamusing_to_me" value="3">Undecided
+            <input type="radio" name="The_college_environment_seems_unamusing_to_me" value="2">Agree
+            <input type="radio" name="The_college_environment_seems_unamusing_to_me" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           44. I feel lonely at college.
+        </td>
+        <td>
+            <input type="radio" name="I_feel_lonely_at_college" value="5">Strongly Disagree
+            <input type="radio" name="I_feel_lonely_at_college" value="4">Disagree
+            <input type="radio" name="I_feel_lonely_at_college" value="3">Undecided
+            <input type="radio" name="I_feel_lonely_at_college" value="2">Agree
+            <input type="radio" name="I_feel_lonely_at_college" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           45. I feel depressed while doing class-work.
+        </td>
+        <td>
+            <input type="radio" name="I_feel_depressed_while_doing_class_work" value="5">Strongly Disagree
+            <input type="radio" name="I_feel_depressed_while_doing_class_work" value="4">Disagree
+            <input type="radio" name="I_feel_depressed_while_doing_class_work" value="3">Undecided
+            <input type="radio" name="I_feel_depressed_while_doing_class_work" value="2">Agree
+            <input type="radio" name="I_feel_depressed_while_doing_class_work" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           46. I feel like crying during college-time.
+        </td>
+        <td>
+            <input type="radio" name="I_feel_like_crying_during_college_time" value="5">Strongly Disagree
+            <input type="radio" name="I_feel_like_crying_during_college_time" value="4">Disagree
+            <input type="radio" name="I_feel_like_crying_during_college_time" value="3">Undecided
+            <input type="radio" name="I_feel_like_crying_during_college_time" value="2">Agree
+            <input type="radio" name="I_feel_like_crying_during_college_time" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           47. I feel burdened by studying.
+        </td>
+        <td>
+            <input type="radio" name="I_feel_burdened_by_studying" value="5">Strongly Disagree
+            <input type="radio" name="I_feel_burdened_by_studying" value="4">Disagree
+            <input type="radio" name="I_feel_burdened_by_studying" value="3">Undecided
+            <input type="radio" name="I_feel_burdened_by_studying" value="2">Agree
+            <input type="radio" name="I_feel_burdened_by_studying" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           48. I feel that college-teachers do not pay attention to my problems.
+        </td>
+        <td>
+            <input type="radio" name="College_teachers_do_not_pay_attention_to_my_problems" value="5">Strongly Disagree
+            <input type="radio" name="College_teachers_do_not_pay_attention_to_my_problems" value="4">Disagree
+            <input type="radio" name="College_teachers_do_not_pay_attention_to_my_problems" value="3">Undecided
+            <input type="radio" name="College_teachers_do_not_pay_attention_to_my_problems" value="2">Agree
+            <input type="radio" name="College_teachers_do_not_pay_attention_to_my_problems" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           49. My class-mates often make fun of me.
+        </td>
+        <td>
+            <input type="radio" name="My_class_mates_often_make_fun_of_me" value="5">Strongly Disagree
+            <input type="radio" name="My_class_mates_often_make_fun_of_me" value="4">Disagree
+            <input type="radio" name="My_class_mates_often_make_fun_of_me" value="3">Undecided
+            <input type="radio" name="My_class_mates_often_make_fun_of_me" value="2">Agree
+            <input type="radio" name="My_class_mates_often_make_fun_of_me" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           50. I do not participate in most of the events organised by the college.
+        </td>
+        <td>
+            <input type="radio" name="I_do_not_participate_in_most_of_the_events" value="5">Strongly Disagree
+            <input type="radio" name="I_do_not_participate_in_most_of_the_events" value="4">Disagree
+            <input type="radio" name="I_do_not_participate_in_most_of_the_events" value="3">Undecided
+            <input type="radio" name="I_do_not_participate_in_most_of_the_events" value="2">Agree
+            <input type="radio" name="I_do_not_participate_in_most_of_the_events" value="1">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           51. I like going to college.
+        </td>
+        <td>
+            <input type="radio" name="I_like_going_to_college" value="1">Strongly Disagree
+            <input type="radio" name="I_like_going_to_college" value="2">Disagree
+            <input type="radio" name="I_like_going_to_college" value="3">Undecided
+            <input type="radio" name="I_like_going_to_college" value="4">Agree
+            <input type="radio" name="I_like_going_to_college" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           52. I am interested in most of the subjects taught in my class.
+        </td>
+        <td>
+            <input type="radio" name="Interested_in_most_of_the_subjects_taught_in_my_class" value="1">Strongly Disagree
+            <input type="radio" name="Interested_in_most_of_the_subjects_taught_in_my_class" value="2">Disagree
+            <input type="radio" name="Interested_in_most_of_the_subjects_taught_in_my_class" value="3">Undecided
+            <input type="radio" name="Interested_in_most_of_the_subjects_taught_in_my_class" value="4">Agree
+            <input type="radio" name="Interested_in_most_of_the_subjects_taught_in_my_class" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           53. My teachers are ready to solve my difficulties.
+        </td>
+        <td>
+            <input type="radio" name="My_teachers_are_ready_to_solve_my_difficulties" value="1">Strongly Disagree
+            <input type="radio" name="My_teachers_are_ready_to_solve_my_difficulties" value="2">Disagree
+            <input type="radio" name="My_teachers_are_ready_to_solve_my_difficulties" value="3">Undecided
+            <input type="radio" name="My_teachers_are_ready_to_solve_my_difficulties" value="4">Agree
+            <input type="radio" name="My_teachers_are_ready_to_solve_my_difficulties" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           54. I never hesitate while stating my views in the class.
+        </td>
+        <td>
+            <input type="radio" name="I_never_hesitate_while_stating_my_views_in_the_class" value="1">Strongly Disagree
+            <input type="radio" name="I_never_hesitate_while_stating_my_views_in_the_class" value="2">Disagree
+            <input type="radio" name="I_never_hesitate_while_stating_my_views_in_the_class" value="3">Undecided
+            <input type="radio" name="I_never_hesitate_while_stating_my_views_in_the_class" value="4">Agree
+            <input type="radio" name="I_never_hesitate_while_stating_my_views_in_the_class" value="5">Strongly Agree
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+           55. I usually accomplish my home-task on the same day.
+        </td>
+        <td>
+            <input type="radio" name="I_usually_accomplish_my_home_task_on_the_same_day" value="1">Strongly Disagree
+            <input type="radio" name="I_usually_accomplish_my_home_task_on_the_same_day" value="2">Disagree
+            <input type="radio" name="I_usually_accomplish_my_home_task_on_the_same_day" value="3">Undecided
+            <input type="radio" name="I_usually_accomplish_my_home_task_on_the_same_day" value="4">Agree
+            <input type="radio" name="I_usually_accomplish_my_home_task_on_the_same_day" value="5">Strongly Agree
+        </td>
+    </tr>
+    
+
+    <tr >
+        <td colspan="2">
+            <center><input type="submit" name="" id="">
+            <input type="reset" name="" id=""></center>
+            
+        </td>
+    </tr>
+</table>
+</form>
+</center>
+  <!-- Footer -->
+  <footer class="bg-primary text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row text-start">
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold">InsightPU</h5>
+          <p>Your partner in emotional well-being and self-discovery.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold mb-2">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold mb-2">Follow Us</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Instagram</a></li>
+            <li><a href="#" class="text-white text-decoration-none">YouTube</a></li>
+            <li><a href="#" class="text-white text-decoration-none">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center mt-4 small text-light">&copy; 2025 InsightPU. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

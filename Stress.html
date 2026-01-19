@@ -1,0 +1,1426 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InsightPU </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="icon" href="images/logo.png" />
+  
+  <style>
+     i
+    {
+      color: red;
+    }
+    :root {
+      --primary: #1e3a8a;
+      --accent: #facc15;
+    }
+    .bg-primary {
+      background-color: var(--primary) !important;
+    }
+    .text-primary {
+      color: var(--primary) !important;
+    }
+    .btn-primary {
+      background-color: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover {
+      background-color: #2745a6;
+      border-color: #2745a6;
+    }
+    a:hover {
+      color: var(--accent) !important;
+    }
+  </style>
+</head>
+<body style="font-family: 'Times New Roman';">
+
+  <!-- Responsive Navbar -->
+  <nav class="navbar navbar-expand-md bg-primary navbar-dark shadow" >
+    <div class="container" style="font-size: 25px;">
+      <img src="images/logo.png" alt="" height="120px" width="120px" >
+      <a class="navbar-brand fw-bold" href="index.html">InsightPU</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Tests
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Stress.html">Stress</a></li>
+            <li><a class="dropdown-item" href="Wellness.html">Wellness</a></li>
+            
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">LogIn/SignUp</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <center>
+    <h1><b>Demographics</b></h1>
+  </center>
+
+
+  <center>
+    <form action="Stress.php" method="post" style="font-size: 20px;height: auto;width: 100%;">
+      <table>
+        <tr>
+          <th>
+            Name:<i>*</i>
+          </th>
+          <td>
+            <input type="text" name="Name" placeholder="Enter Name" required style="border: solid red; border-radius: 20px;padding-left: 15px;width: 150px; margin-top: 4px;">
+          </td>
+        </tr>
+        <tr>
+          <th>
+            Enrollment Number:<i>*</i>
+          </th>
+          <td>
+            <input type="number" name="Enrollment" placeholder="Enrollment" required
+              style="border: solid red; border-radius: 20px;padding-left: 15px;width: 150px; margin-top: 4px;">
+          </td>
+        </tr>
+        <tr>
+          <th>
+            MObile Number:<i>*</i>
+          </th>
+          <td>
+            <input type="number" name="Mobile" required placeholder="Mobile"
+              style="border: solid red; border-radius: 20px;padding-left: 15px;width: 150px; margin-top: 4px;">
+          </td>
+        </tr>
+
+        <tr>
+          <th>
+            Personal Email:<i>*</i>
+          </th>
+          <td>
+            <input type="text" name="Personal_Email" required placeholder="Personal Email" style="border: solid red; border-radius: 20px;padding-left: 15px;margin-top: 4px;margin-bottom: 4px;">
+          </td>
+        </tr>
+        <tr>
+          <th>
+            PU Email:<i>*</i>
+          </th>
+          <td>
+            <input type="text" name="PU_Email" id="" required placeholder="PU Email" style="border: solid red; border-radius: 20px;padding-left: 15px;margin-top: 4px;margin-bottom: 4px;">
+          </td>
+        </tr>
+        <tr>
+
+          <th>
+            Age:<i>*</i>
+          </th>
+          <td>
+            <input type="number" name="Age" required placeholder="Age"
+              style="border: solid red; border-radius: 20px;padding-left: 15px;width: 150px; margin-top: 4px;">
+          </td>
+        </tr>
+        <tr>
+          <th>
+            Gender:<i>*</i>
+          </th>
+          <td style="padding-left: 10px;">
+            <input type="radio" name="Gender" id="g1" value="Male">Male
+            <input type="radio" name="Gender" id="g2" value="Female">Female
+            <input type="radio" name="Gender" id="g3" value="Non-Binary">Non-Binary
+            <input type="radio" name="Gender" id="g4" value="Not Prefer to Say">Not Prefer to Say
+          </td>
+        </tr>
+        <tr>
+          <th>
+            Last Exam Marks (%)<i>*</i>
+          </th>
+          <td>
+
+            <input type="number" name="Marks" required placeholder="With decimal"
+              style="border: solid red; border-radius: 20px;padding-left: 15px;width: 150px; margin-top: 4px;">
+
+          </td>
+        </tr>
+        <tr>
+          <th>
+            District<i>*</i>
+          </th>
+          <td>
+            <input type="text" name="District" placeholder="District" required style="border: solid red; border-radius: 20px;padding-left: 15px;margin-top: 4px;">
+          </td>
+        </tr>
+
+        <tr>
+          <th>
+            State<i>*</i>
+          </th>
+          <td>
+            <input type="text" name="State" placeholder="State" required style="border: solid red; border-radius: 20px;padding-left: 15px;margin-top: 4px;">
+          </td>
+        </tr>
+
+        <tr>
+          <th>
+            Country:<i>*</i>
+          </th>
+          <td>
+            <input type="text" name="Country" placeholder="Country" id="" required style="border: solid red; border-radius: 20px;padding-left: 15px;margin-top: 4px;margin-bottom: 4px;">
+          </td>
+        </tr>
+
+        <tr>
+          <th>
+            Date of Birth<i>*</i>
+          </th>
+          <td>
+            <input type="date" name="DOB" required style="border: solid red; border-radius: 20px;padding-left: 15px;margin-top: 4px;margin-bottom: 4px;">
+          </td>
+        </tr>
+        <tr>
+          <th>
+            Course you are enrolled in:<i>*</i>
+          </th>
+          <td>
+            <input type="text" name="Course" placeholder="Course Name" style="border: solid red; border-radius: 20px;padding-left: 15px;margin-top: 4px;margin-bottom: 4px;">
+          </td>
+        </tr>
+        <tr>
+          <th>
+            12th Class Subject Stream<i>*</i>
+          </th>
+          <td>
+            <select name="12th_Stream" id="">
+              <option value="select">---Select---</option>
+              <option value="Science">Science</option>
+              <option value="Commerce">Commerce</option>
+              <option value="Arts/Humanity">Arts/Humanity</option>
+              <option value="Vocational">Vocational</option>
+              <option value="Other">Other</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <th>
+            Mother's Education<i>*</i>
+          </th>
+          <td>
+            <select name="Mother_Education" id="">
+              <option value="select">---Select---</option>
+              <option value="No formal education">No formal education </option>
+              <option value="Primary">Primary </option>
+              <option value="Secondary">Secondary </option>
+              <option value="Higher Secondary">Higher Secondary </option>
+              <option value="Graduate">Graduate </option>
+              <option value="Post-Graduate">Post-Graduate</option>
+              <option value="Doctorate">Doctorate</option>
+              <option value="Other">Other</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <th>
+            Father's Education<i>*</i>
+          </th>
+          <td>
+            <select name="Father_Education" id="">
+              <option value="select">---Select---</option>
+              <option value="No formal education">No formal education </option>
+              <option value="Primary">Primary </option>
+              <option value="Secondary">Secondary </option>
+              <option value="Higher Secondary">Higher Secondary </option>
+              <option value="Graduate">Graduate </option>
+              <option value="Post-Graduate">Post-Graduate</option>
+              <option value="Doctorate">Doctorate</option>
+              <option value="Other">Other</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <th>
+            Family Income Annually:<i>*</i>
+          </th>
+          <td>
+            <select name="Family_Income" id="">
+              <option value="select">---Select---</option>
+              <option value="Below ₹1,20,000 ">Below ₹1,20,000 </option>
+              <option value="₹1,20,000 - ₹3,00,000 ">₹1,20,000 - ₹3,00,000 </option>
+              <option value="₹3,00,001 - ₹6,00,000 ">₹3,00,001 - ₹6,00,000 </option>
+              <option value="₹6,00,001 - ₹12,00,000">₹6,00,001 - ₹12,00,000</option>
+              <option value="Above ₹12,00,000">Above ₹12,00,000</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <th>
+            Accommodation Type:<i>*</i>
+          </th>
+          <td>
+            <select name="Accommodation" id="">
+              <option value="select">---Select---</option>
+              <option value="Hostel">Hostel</option>
+              <option value="Localite (with family)">Localite (with family)</option>
+              <option value="PG (Paying Guest)">PG (Paying Guest)</option>
+              <option value="Staying with relatives">Staying with relatives</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <th>
+            Category:<i>*</i>
+          </th>
+          <td>
+            <select name="Category" id="">
+              <option value="select">---Select--</option>
+              <option value="General">General</option>
+              <option value="OBC">OBC</option>
+              <option value="SC">SC</option>
+              <option value="ST">ST</option>
+              <option value="NRI">NRI</option>
+              <option value="Foreign National">Foreign National</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+      <br><br>
+
+
+      <h1><b>Lifestyle & Personality Preferences</b></h1>
+
+      <table>
+        <tr>
+          <th>
+            Are You a Morning Bird or Night Owl?
+          </th>
+          <td>
+            <select name="Morning_bird" id="">
+              <option value="select">---Select--</option>
+              <option value="I rise with the sun">I rise with the sun </option>
+              <option value="I amm alive after midnight">I'm alive after midnight </option>
+              <option value="Depends on exams">Depends on exams </option>
+              <option value="I do not even know anymore">I don't even know anymore</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <th>What’s Your Vibe on Sexual Orientation?</th>
+          <td>
+            <select name="Sexual_Orientation" id="">
+              <option value="select">---Select--</option>
+              <option value="It is fluid and personal"> It’s fluid and personal </option>
+              <option value="Everyone should be free to love">Everyone should be free to love </option>
+              <option value="I do not really think about it">I don’t really think about it</option>
+              <option value="I am learning and open-minded">I’m learning and open-minded</option>
+              <option value="Prefer not to say">Prefer not to say</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <th>
+            Your Take on Parties?:
+          </th>
+          <td>
+            <select name="Parties" id="">
+              <option value="select">---Select---</option>
+              <option value="Love them. I am the life of the party">Love them! I’m the life of the party </option>
+              <option value="Only if close friends are there">Only if close friends are there </option>
+              <option value="Meh. I prefer chill hangouts">Meh. I prefer chill hangouts</option>
+              <option value="No parties please, I like my peace">No parties please, I like my peace</option>
+              <option value="I like hosting more than attending">I like hosting more than attending</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <th>
+            Beach or Mountain?:
+          </th>
+          <td>
+            <select name="BeachMountain" id="">
+              <option value="select">---Select---</option>
+              <option value="Beach baby">Beach baby </option>
+              <option value="Mountain soul">Mountain soul </option>
+              <option value="Anywhere with Wi-Fi">Anywhere with Wi-Fi </option>
+              <option value="I love both equally">I love both equally </option>
+              <option value="Neither — give me a cityscape!">Neither — give me a cityscape! </option>
+            </select>
+          </td>
+        </tr>
+      </table>
+
+      <br><br>
+      <p style="font-size: 30px;height: auto; width: 100%; padding: 10px; text-align: justify;">
+    The next few questions describe some events and situations that occur frequently in students' lives. For example,
+    "breaking of friendships," "passing an exam' etc. Read each statement carefully. You have to tell the degree of
+    stress you experienced during that event. Indicate this by putting a tick (4) in the column next to the statement.
+    Against each statement, rate the degree of stress by putting a tick mark (✔). There is no time limit to complete the
+    scale, but do not waste your time. Your responses will be kept strictly confidential.
+  </p>
+      <br>
+
+      <h1><b>Statements</b></h1>
+
+      <br>
+      <table style="width: 750px;">
+        <tr>
+          <td>
+            Theft of wealth and property
+          </td>
+          <td>
+            <select name="Theft_of_wealth_and_property" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Theft or loss of a personally valuable possessionTheft or loss of a personally valuable possession</td>
+          <td>
+            <select name="Theft_or_loss_of_a_personally_valuable_possession" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            A major financial trouble arose
+          </td>
+          <td>
+            <select name="A_major_financial_trouble_arose" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            Family income decreased heavily
+          </td>
+          <td>
+            <select name="Family_income_decreased_heavily" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Relations with some family member got strained</td>
+          <td>
+            <select name="Relations_with_some_family_member_got_strained" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Family member interfered in personal matters  </td>
+          <td>
+            <select name="Family_member_interfered_in_personal_matters" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Family environment got tense</td>
+          <td>
+            <select name="Family_environment_got_tense" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Parents favored siblings  </td>
+          <td>
+            <select name="Parents_favored_siblings" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>A serious difference arose with a friend and neighbor</td>
+          <td>
+            <select name="A_serious_difference_arose_with_a_friend_and_neighbor" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Relations with an authority (hostel warden, teacher etc) deteriorated </td>
+          <td>
+            <select name="Relations_with_an_authority" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Relations with girl/boy friend got strained </td>
+          <td>
+            <select name="Relations_with_girl_boy_friend_got_strained" id="">
+               <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Parents did not trust me on certain occasions </td>
+          <td>
+            <select name="Parents_did_not_trust_me_on_certain_occasions" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>People behaved indifferently towards me </td>
+          <td>
+            <select name="People_behaved_indifferently_towards_me" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>People misunderstood me </td>
+          <td>
+            <select name="People_misunderstood_me" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Compared to others, I found myself inferior </td>
+          <td>
+            <select name="Compared_to_others" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Physical beauty diminished </td>
+          <td>
+            <select name="Physical_beauty_diminished" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Aspirations of my life remained unfulfilled</td>
+          <td>
+            <select name="Aspirations_of_my_life_remained_unfulfilled" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>I was not honoured for the commendable work I did </td>
+          <td>
+            <select name="I_was_not_honoured_for_the_commendable_work_I_did" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>I was blamed for no fault of mine</td>
+          <td>
+            <select name="I_was_blamed_for_no_fault_of_mine" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Parents scolded or beat </td>
+          <td>
+            <select name="Parents_scolded_or_beat" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Teacher Scolded</td>
+          <td>
+            <select name="Teacher_Scolded" id="">
+               <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>My family was dishonoured </td>
+          <td>
+            <select name="My_family_was_dishonoured" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Passed exam with poor marks </td>
+          <td>
+            <select name="Passed_exam_with_poor_marks" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Failed in examination </td>
+          <td>
+            <select name="Failed_in_examination" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Disciplinary action was taken action against me</td>
+          <td>
+            <select name="Disciplinary_action_was_taken_action_against_me" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>A Family member was jailed</td>
+          <td>
+            <select name="A_Family_member_was_jailed" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Apprehended for a simple breach of law </td>
+          <td>
+            <select name="Apprehended_for_a_simple_breach_of_law" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>A close friend died </td>
+          <td>
+            <select name="A_close_friend_died" id="">
+               <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            A close family member died 
+          </td>
+          <td>
+            <select name="A_close_family_member_died" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>A pet died</td>
+          <td>
+            <select name="A_pet_died" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>A relative died</td>
+          <td>
+            <select name="A_relative_died" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>A family member was missing </td>
+          <td>
+            <select name="A_family_member_was_missing" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Separated from someone near and dear </td>
+          <td>
+            <select name="Separated_from_someone_near_and_dear" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Engagement was broken </td>
+          <td>
+            <select name="Engagement_was_broken" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Could not marry the person I loved </td>
+          <td>
+            <select name="Could_not_marry_the_person_I_loved" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Family members frequently got ill </td>
+          <td>
+            <select name="Family_members_frequently_got_ill" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>A  family member was admitted to the hospital </td>
+          <td>
+            <select name="A_family_member_was_admitted_to_the_hospital" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>A family member developed a mental illness </td>
+          <td>
+            <select name="A_family_member_developed_a_mental_illness" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>A  close friend/ relative developed a serious disease </td>
+          <td>
+            <select name="A_close_friend_relative_developed_a_serious_disease" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Major deterioration in health of a family member ( but was not admitted in the hospital) </td>
+          <td>
+            <select name="Major_deterioration_in_health_of_a_family_member" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Started living at a friend's/relative's place </td>
+          <td>
+            <select name="Started_living_at_a_friends_relatives_place" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Started living away from home</td>
+          <td>
+            <select name="Started_living_in_a_hard_room" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Major decrease in outings and social activities </td>
+          <td>
+            <select name="Major_decrease_in_outings_and_social_activities" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Appeared in exam despite ill health </td>
+          <td>
+            <select name="Appeared_in_exam_despite_ill_health" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Could not appear in exam due to illness or some other reason </td>
+          <td>
+            <select name="Could_not_appear_in_exam_due_to_illness_or_some_other_reason" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>I had to choose a subject I was not interested in</td>
+          <td>
+            <select name="I_had_to_choose_a_subject_I_was_not_interested_in" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>The course was not completed in the class </td>
+          <td>
+            <select name="The_course_was_not_completed_in_the_class" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Could not secure admission in an important class or course </td>
+          <td>
+            <select name="Could_not_secure_admission_in_an_important_class_or_course" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Indiscipline increased in the university </td>
+          <td>
+            <select name="Indiscipline_increased_in_the_university" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>The teacher acted partially </td>
+          <td>
+            <select name="The_teacher_acted_partially" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>I had inconvenience in finding means of conveyance to the university </td>
+          <td>
+            <select name="I_had_inconvenience_in_finding_means_of_conveyance_to_the_univer" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Important books are not available in the library </td>
+          <td>
+            <select name="Important_books_are_not_available_in_the_library" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Adequate facilities are not available in the laboratory </td>
+          <td>
+            <select name="Adequate_facilities_are_not_available_in_the_laboratory" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Neighbourhood environment interferes in studies </td>
+          <td>
+            <select name="Neighbourhood_environment_interferes_in_studies" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        
+        <tr>
+          <td>Family environment interferes in stüdies </td>
+          <td>
+            <select name="Family_environment_interferes_in_studies" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            Lectures are in comprehensible 
+          </td>
+          <td>
+            <select name="Lectures_are_in_comprehensible" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            I do not get adequate time for studies 
+          </td>
+          <td>
+            <select name="I_do_not_get_adequate_time_for_studies" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Exams are held late </td>
+          <td>
+            <select name="Exams_are_held_late" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>My father/ mother got involved in an extramarital relationship </td>
+          <td>
+            <select name="My_father_mother_got_involved_in_an_extramarital_relationship" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>I  could not buy the expensive bike/car my friend has bought </td>
+          <td>
+            <select name="I_could_not_buy_the_expensive_bike_car_my_friend_has_bought" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>My friend has become more popular than me amongst the opposite sex</td>
+          <td>
+            <select name="My_friend_has_become_more_popular_amongst_the_opposite_sex" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>I  have been sexually abused </td>
+          <td>
+            <select name="I_have_been_sexually_abused" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>My parents are separated </td>
+          <td>
+            <select name="My_parents_are_separated" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>I have to accept a step-parent at this stage</td>
+          <td>
+            <select name="I_have_to_accept_a_step_parent_at_this_stage" id="">
+              <option value="0">---Select--</option>
+              <option value="1">No Stress</option>
+              <option value="2">Very Little Stress</option>
+              <option value="3">Somewhat Stress</option>
+              <option value="4">Average Stress</option>
+              <option value="5">Much Stress</option>
+              <option value="6">Too Much Stress</option>
+              <option value="7">Unbearable stress </option>
+            </select>
+          </td>
+        </tr>
+      </table>
+<br>
+      <input type="submit">
+      <input type="reset">
+    </form>
+  </center>
+<br><br>
+
+
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row text-start">
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold">InsightPU</h5>
+          <p>Your partner in emotional well-being and self-discovery.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold mb-2">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold mb-2">Follow Us</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Instagram</a></li>
+            <li><a href="#" class="text-white text-decoration-none">YouTube</a></li>
+            <li><a href="#" class="text-white text-decoration-none">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center mt-4 small text-light">&copy; 2025 InsightPU. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
